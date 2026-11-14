@@ -1,0 +1,776 @@
+{
+  "model_filename": "apple_sorting_v3_best.pt",
+  "model_sha256": "848ee874e9deb5141711686a9c3c9a58db9d567fcecb01d7b232e74b0f89ea7b",
+  "model_scale": "n",
+  "class_names": {
+    "0": "green",
+    "1": "red",
+    "2": "yellow"
+  },
+  "confidence_threshold": 0.65,
+  "inference_image_size": 640,
+  "device": "CPU",
+  "source_recording": "berets-physical-sorting.mp4",
+  "clip_source_start_seconds": 9,
+  "clip_duration_seconds": 5.0,
+  "playback_fps": 8,
+  "note": "Offline inference on recorded demonstration footage; not a benchmark or a Raspberry Pi live inference recording. All predicted boxes are retained.",
+  "frames": [
+    {
+      "source_time_seconds": 9.0,
+      "boxes": [
+        {
+          "class": "green",
+          "confidence": 0.92691,
+          "xyxy": [
+            526.55,
+            331.38,
+            701.97,
+            480.0
+          ]
+        },
+        {
+          "class": "red",
+          "confidence": 0.89511,
+          "xyxy": [
+            0.0,
+            343.15,
+            139.48,
+            479.87
+          ]
+        }
+      ]
+    },
+    {
+      "source_time_seconds": 9.125,
+      "boxes": [
+        {
+          "class": "green",
+          "confidence": 0.91944,
+          "xyxy": [
+            534.66,
+            329.06,
+            709.53,
+            480.0
+          ]
+        },
+        {
+          "class": "red",
+          "confidence": 0.88163,
+          "xyxy": [
+            0.0,
+            326.03,
+            152.44,
+            478.83
+          ]
+        }
+      ]
+    },
+    {
+      "source_time_seconds": 9.25,
+      "boxes": [
+        {
+          "class": "green",
+          "confidence": 0.92319,
+          "xyxy": [
+            548.78,
+            326.66,
+            723.92,
+            480.0
+          ]
+        },
+        {
+          "class": "red",
+          "confidence": 0.91465,
+          "xyxy": [
+            0.22,
+            329.09,
+            163.23,
+            480.0
+          ]
+        }
+      ]
+    },
+    {
+      "source_time_seconds": 9.375,
+      "boxes": [
+        {
+          "class": "red",
+          "confidence": 0.91554,
+          "xyxy": [
+            13.64,
+            331.7,
+            180.28,
+            480.0
+          ]
+        },
+        {
+          "class": "green",
+          "confidence": 0.91375,
+          "xyxy": [
+            565.83,
+            321.79,
+            740.42,
+            473.0
+          ]
+        }
+      ]
+    },
+    {
+      "source_time_seconds": 9.5,
+      "boxes": [
+        {
+          "class": "red",
+          "confidence": 0.9164,
+          "xyxy": [
+            38.54,
+            329.2,
+            200.69,
+            479.87
+          ]
+        },
+        {
+          "class": "green",
+          "confidence": 0.87497,
+          "xyxy": [
+            512.98,
+            192.0,
+            667.19,
+            327.49
+          ]
+        }
+      ]
+    },
+    {
+      "source_time_seconds": 9.625,
+      "boxes": [
+        {
+          "class": "red",
+          "confidence": 0.9151,
+          "xyxy": [
+            45.76,
+            322.48,
+            206.46,
+            469.94
+          ]
+        },
+        {
+          "class": "green",
+          "confidence": 0.87608,
+          "xyxy": [
+            514.88,
+            137.6,
+            646.11,
+            264.88
+          ]
+        }
+      ]
+    },
+    {
+      "source_time_seconds": 9.75,
+      "boxes": [
+        {
+          "class": "red",
+          "confidence": 0.92404,
+          "xyxy": [
+            50.06,
+            310.2,
+            210.15,
+            459.05
+          ]
+        },
+        {
+          "class": "green",
+          "confidence": 0.86319,
+          "xyxy": [
+            528.08,
+            89.35,
+            649.25,
+            208.12
+          ]
+        }
+      ]
+    },
+    {
+      "source_time_seconds": 9.875,
+      "boxes": [
+        {
+          "class": "red",
+          "confidence": 0.90472,
+          "xyxy": [
+            54.5,
+            305.73,
+            213.36,
+            454.98
+          ]
+        },
+        {
+          "class": "green",
+          "confidence": 0.90009,
+          "xyxy": [
+            549.54,
+            56.44,
+            659.97,
+            162.67
+          ]
+        }
+      ]
+    },
+    {
+      "source_time_seconds": 10.0,
+      "boxes": [
+        {
+          "class": "red",
+          "confidence": 0.89894,
+          "xyxy": [
+            62.48,
+            303.57,
+            221.41,
+            451.12
+          ]
+        },
+        {
+          "class": "green",
+          "confidence": 0.77651,
+          "xyxy": [
+            548.9,
+            42.39,
+            642.64,
+            137.02
+          ]
+        }
+      ]
+    },
+    {
+      "source_time_seconds": 10.125,
+      "boxes": [
+        {
+          "class": "red",
+          "confidence": 0.90432,
+          "xyxy": [
+            71.3,
+            304.07,
+            230.67,
+            452.75
+          ]
+        }
+      ]
+    },
+    {
+      "source_time_seconds": 10.25,
+      "boxes": [
+        {
+          "class": "red",
+          "confidence": 0.89871,
+          "xyxy": [
+            84.45,
+            303.2,
+            241.72,
+            451.81
+          ]
+        },
+        {
+          "class": "green",
+          "confidence": 0.70039,
+          "xyxy": [
+            530.58,
+            22.88,
+            625.86,
+            118.94
+          ]
+        }
+      ]
+    },
+    {
+      "source_time_seconds": 10.375,
+      "boxes": [
+        {
+          "class": "red",
+          "confidence": 0.90845,
+          "xyxy": [
+            103.97,
+            300.95,
+            259.53,
+            450.17
+          ]
+        },
+        {
+          "class": "green",
+          "confidence": 0.86749,
+          "xyxy": [
+            530.56,
+            45.36,
+            623.28,
+            142.44
+          ]
+        }
+      ]
+    },
+    {
+      "source_time_seconds": 10.5,
+      "boxes": [
+        {
+          "class": "red",
+          "confidence": 0.91585,
+          "xyxy": [
+            121.7,
+            297.74,
+            277.66,
+            445.59
+          ]
+        },
+        {
+          "class": "green",
+          "confidence": 0.85321,
+          "xyxy": [
+            523.65,
+            66.16,
+            619.37,
+            164.91
+          ]
+        }
+      ]
+    },
+    {
+      "source_time_seconds": 10.625,
+      "boxes": [
+        {
+          "class": "red",
+          "confidence": 0.9173,
+          "xyxy": [
+            137.22,
+            299.63,
+            291.33,
+            447.02
+          ]
+        }
+      ]
+    },
+    {
+      "source_time_seconds": 10.75,
+      "boxes": [
+        {
+          "class": "red",
+          "confidence": 0.91147,
+          "xyxy": [
+            155.59,
+            301.01,
+            308.44,
+            448.13
+          ]
+        }
+      ]
+    },
+    {
+      "source_time_seconds": 10.875,
+      "boxes": [
+        {
+          "class": "red",
+          "confidence": 0.91564,
+          "xyxy": [
+            166.91,
+            301.25,
+            319.48,
+            448.96
+          ]
+        }
+      ]
+    },
+    {
+      "source_time_seconds": 11.0,
+      "boxes": [
+        {
+          "class": "red",
+          "confidence": 0.92228,
+          "xyxy": [
+            177.07,
+            303.68,
+            329.63,
+            452.5
+          ]
+        }
+      ]
+    },
+    {
+      "source_time_seconds": 11.125,
+      "boxes": [
+        {
+          "class": "red",
+          "confidence": 0.90695,
+          "xyxy": [
+            191.05,
+            300.97,
+            344.37,
+            449.55
+          ]
+        }
+      ]
+    },
+    {
+      "source_time_seconds": 11.25,
+      "boxes": [
+        {
+          "class": "red",
+          "confidence": 0.916,
+          "xyxy": [
+            209.17,
+            300.16,
+            361.12,
+            451.96
+          ]
+        }
+      ]
+    },
+    {
+      "source_time_seconds": 11.375,
+      "boxes": [
+        {
+          "class": "red",
+          "confidence": 0.90562,
+          "xyxy": [
+            232.4,
+            301.98,
+            376.88,
+            454.18
+          ]
+        }
+      ]
+    },
+    {
+      "source_time_seconds": 11.5,
+      "boxes": [
+        {
+          "class": "red",
+          "confidence": 0.9075,
+          "xyxy": [
+            242.86,
+            264.59,
+            377.26,
+            401.48
+          ]
+        }
+      ]
+    },
+    {
+      "source_time_seconds": 11.625,
+      "boxes": [
+        {
+          "class": "red",
+          "confidence": 0.75952,
+          "xyxy": [
+            230.46,
+            179.44,
+            364.83,
+            317.75
+          ]
+        }
+      ]
+    },
+    {
+      "source_time_seconds": 11.75,
+      "boxes": []
+    },
+    {
+      "source_time_seconds": 11.875,
+      "boxes": []
+    },
+    {
+      "source_time_seconds": 12.0,
+      "boxes": []
+    },
+    {
+      "source_time_seconds": 12.125,
+      "boxes": [
+        {
+          "class": "green",
+          "confidence": 0.69624,
+          "xyxy": [
+            539.84,
+            76.52,
+            633.03,
+            176.84
+          ]
+        }
+      ]
+    },
+    {
+      "source_time_seconds": 12.25,
+      "boxes": [
+        {
+          "class": "green",
+          "confidence": 0.8484,
+          "xyxy": [
+            534.65,
+            78.01,
+            629.76,
+            177.51
+          ]
+        }
+      ]
+    },
+    {
+      "source_time_seconds": 12.375,
+      "boxes": [
+        {
+          "class": "red",
+          "confidence": 0.8876,
+          "xyxy": [
+            345.78,
+            100.75,
+            446.24,
+            204.3
+          ]
+        },
+        {
+          "class": "green",
+          "confidence": 0.84376,
+          "xyxy": [
+            531.75,
+            78.5,
+            626.25,
+            178.23
+          ]
+        }
+      ]
+    },
+    {
+      "source_time_seconds": 12.5,
+      "boxes": [
+        {
+          "class": "red",
+          "confidence": 0.90526,
+          "xyxy": [
+            374.19,
+            66.32,
+            469.38,
+            170.78
+          ]
+        },
+        {
+          "class": "green",
+          "confidence": 0.71163,
+          "xyxy": [
+            529.56,
+            79.58,
+            622.57,
+            177.34
+          ]
+        }
+      ]
+    },
+    {
+      "source_time_seconds": 12.625,
+      "boxes": [
+        {
+          "class": "green",
+          "confidence": 0.82917,
+          "xyxy": [
+            527.5,
+            79.27,
+            620.62,
+            177.09
+          ]
+        }
+      ]
+    },
+    {
+      "source_time_seconds": 12.75,
+      "boxes": [
+        {
+          "class": "green",
+          "confidence": 0.88175,
+          "xyxy": [
+            523.32,
+            77.6,
+            619.23,
+            176.02
+          ]
+        }
+      ]
+    },
+    {
+      "source_time_seconds": 12.875,
+      "boxes": [
+        {
+          "class": "red",
+          "confidence": 0.90043,
+          "xyxy": [
+            351.21,
+            44.19,
+            441.82,
+            137.25
+          ]
+        },
+        {
+          "class": "green",
+          "confidence": 0.87674,
+          "xyxy": [
+            523.19,
+            77.55,
+            618.56,
+            176.28
+          ]
+        }
+      ]
+    },
+    {
+      "source_time_seconds": 13.0,
+      "boxes": [
+        {
+          "class": "red",
+          "confidence": 0.87923,
+          "xyxy": [
+            350.92,
+            51.81,
+            442.95,
+            145.07
+          ]
+        },
+        {
+          "class": "green",
+          "confidence": 0.85454,
+          "xyxy": [
+            523.54,
+            79.27,
+            618.53,
+            176.49
+          ]
+        }
+      ]
+    },
+    {
+      "source_time_seconds": 13.125,
+      "boxes": [
+        {
+          "class": "red",
+          "confidence": 0.89235,
+          "xyxy": [
+            350.16,
+            49.41,
+            440.55,
+            141.21
+          ]
+        },
+        {
+          "class": "green",
+          "confidence": 0.86676,
+          "xyxy": [
+            523.48,
+            79.5,
+            618.24,
+            176.72
+          ]
+        }
+      ]
+    },
+    {
+      "source_time_seconds": 13.25,
+      "boxes": [
+        {
+          "class": "red",
+          "confidence": 0.88523,
+          "xyxy": [
+            349.33,
+            50.88,
+            439.47,
+            141.85
+          ]
+        },
+        {
+          "class": "green",
+          "confidence": 0.86717,
+          "xyxy": [
+            522.67,
+            78.88,
+            617.03,
+            176.49
+          ]
+        }
+      ]
+    },
+    {
+      "source_time_seconds": 13.375,
+      "boxes": [
+        {
+          "class": "red",
+          "confidence": 0.89952,
+          "xyxy": [
+            350.69,
+            54.25,
+            440.44,
+            146.01
+          ]
+        },
+        {
+          "class": "green",
+          "confidence": 0.80333,
+          "xyxy": [
+            523.24,
+            82.3,
+            617.71,
+            177.89
+          ]
+        }
+      ]
+    },
+    {
+      "source_time_seconds": 13.5,
+      "boxes": [
+        {
+          "class": "red",
+          "confidence": 0.78589,
+          "xyxy": [
+            361.72,
+            57.44,
+            449.61,
+            149.07
+          ]
+        },
+        {
+          "class": "green",
+          "confidence": 0.70546,
+          "xyxy": [
+            534.42,
+            85.27,
+            627.3,
+            180.17
+          ]
+        }
+      ]
+    },
+    {
+      "source_time_seconds": 13.625,
+      "boxes": [
+        {
+          "class": "green",
+          "confidence": 0.81593,
+          "xyxy": [
+            540.0,
+            82.43,
+            631.02,
+            176.74
+          ]
+        }
+      ]
+    },
+    {
+      "source_time_seconds": 13.75,
+      "boxes": [
+        {
+          "class": "green",
+          "confidence": 0.83816,
+          "xyxy": [
+            551.84,
+            79.07,
+            641.23,
+            174.2
+          ]
+        }
+      ]
+    },
+    {
+      "source_time_seconds": 13.875,
+      "boxes": []
+    }
+  ]
+}

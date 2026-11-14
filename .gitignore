@@ -44,3 +44,6 @@ backups/
 .vscode/
 .DS_Store
 Thumbs.db
+
+# Local raw browser captures
+recordings/

@@ -1,0 +1,202 @@
+{
+  "viewer": "BERETS Classic CAD browser visualisation",
+  "colour": "green",
+  "completed": true,
+  "containerState": {
+    "stations": {
+      "red": "W1",
+      "green": "BL1",
+      "yellow": "W3"
+    },
+    "emptyStack": [
+      "LG1",
+      "LG2",
+      "LG3",
+      "LG4",
+      "LG5",
+      null
+    ],
+    "filledStacks": {
+      "red": [
+        null,
+        null,
+        null,
+        null
+      ],
+      "green": [
+        "W2",
+        null,
+        null,
+        null
+      ],
+      "yellow": [
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    "containers": [
+      {
+        "id": "W1",
+        "shellColor": "#edf1f2",
+        "state": "station",
+        "appleClass": "red",
+        "fruitCount": 0,
+        "slot": "red"
+      },
+      {
+        "id": "W2",
+        "shellColor": "#edf1f2",
+        "state": "filled_stack",
+        "appleClass": "green",
+        "fruitCount": 2,
+        "slot": "green:0"
+      },
+      {
+        "id": "W3",
+        "shellColor": "#edf1f2",
+        "state": "station",
+        "appleClass": "yellow",
+        "fruitCount": 0,
+        "slot": "yellow"
+      },
+      {
+        "id": "LG1",
+        "shellColor": "#81d66d",
+        "state": "empty_stack",
+        "appleClass": null,
+        "fruitCount": 0,
+        "slot": 0
+      },
+      {
+        "id": "LG2",
+        "shellColor": "#81d66d",
+        "state": "empty_stack",
+        "appleClass": null,
+        "fruitCount": 0,
+        "slot": 1
+      },
+      {
+        "id": "LG3",
+        "shellColor": "#81d66d",
+        "state": "empty_stack",
+        "appleClass": null,
+        "fruitCount": 0,
+        "slot": 2
+      },
+      {
+        "id": "LG4",
+        "shellColor": "#81d66d",
+        "state": "empty_stack",
+        "appleClass": null,
+        "fruitCount": 0,
+        "slot": 3
+      },
+      {
+        "id": "LG5",
+        "shellColor": "#81d66d",
+        "state": "empty_stack",
+        "appleClass": null,
+        "fruitCount": 0,
+        "slot": 4
+      },
+      {
+        "id": "BL1",
+        "shellColor": "#2f6fff",
+        "state": "station",
+        "appleClass": "green",
+        "fruitCount": 0,
+        "slot": "green"
+      },
+      {
+        "id": "BL2",
+        "shellColor": "#2f6fff",
+        "state": "reserve",
+        "appleClass": null,
+        "fruitCount": 0,
+        "slot": null
+      },
+      {
+        "id": "RD1",
+        "shellColor": "#dc3c45",
+        "state": "reserve",
+        "appleClass": null,
+        "fruitCount": 0,
+        "slot": null
+      },
+      {
+        "id": "RD2",
+        "shellColor": "#dc3c45",
+        "state": "reserve",
+        "appleClass": null,
+        "fruitCount": 0,
+        "slot": null
+      }
+    ]
+  },
+  "stages": [
+    {
+      "time_seconds": 0,
+      "stage": "Two apples collected. Pause feeding for tray replacement."
+    },
+    {
+      "time_seconds": 1.0,
+      "stage": "Approach the full tray"
+    },
+    {
+      "time_seconds": 2.442,
+      "stage": "Insert forks under the full tray"
+    },
+    {
+      "time_seconds": 3.288,
+      "stage": "Lift and retract the full tray"
+    },
+    {
+      "time_seconds": 4.373,
+      "stage": "Move through the clearance corridor"
+    },
+    {
+      "time_seconds": 5.547,
+      "stage": "Place the full tray in its colour stack"
+    },
+    {
+      "time_seconds": 7.149,
+      "stage": "Withdraw the forks"
+    },
+    {
+      "time_seconds": 7.865,
+      "stage": "Approach the empty-tray stack"
+    },
+    {
+      "time_seconds": 9.29,
+      "stage": "Insert forks under the next empty tray"
+    },
+    {
+      "time_seconds": 10.012,
+      "stage": "Lift the replacement tray"
+    },
+    {
+      "time_seconds": 11.175,
+      "stage": "Install empty tray at the station"
+    },
+    {
+      "time_seconds": 12.808,
+      "stage": "Withdraw from the new tray"
+    },
+    {
+      "time_seconds": 13.532,
+      "stage": "Return to standby"
+    },
+    {
+      "time_seconds": 14.814,
+      "stage": "Replacement installed. Ready for the next apples."
+    }
+  ],
+  "recording_method": "Direct WebGL canvas capture using browser MediaRecorder; no phone or desktop recording.",
+  "playback_note": "Viewer trajectory speed 125%. This is a browser visualisation, not a Gazebo physics validation or physical timing measurement.",
+  "renderer_source": "software/flask_app/static/digital_twin/viewer.bundle.js",
+  "renderer_source_sha256": "86ff0acef327324b79d1e33433b4dc02a9853baceec13f188874fa5839810b30",
+  "capture_changes": "Capture buffer preserved; camera moved back; atmospheric fog disabled for clarity; English stage labels. Trajectory poses and actions unchanged.",
+  "trimmed_initial_idle_seconds": 2.941
+}
