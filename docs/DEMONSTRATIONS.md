@@ -27,3 +27,9 @@ The clip demonstrates inference on recorded footage. It does not establish valid
 ## Physical video
 
 The physical sorting video is the original 66.68-second demonstration. Its video stream was retained; audio and container metadata were removed for the public copy. The README's physical GIF is a short excerpt at normal playback speed.
+
+## Installed-camera screenshot
+
+`media/berets-overhead-camera-detection.png` is an unchanged screenshot extracted from the project report. It shows the fixed camera above the conveyor, detections of red and green apples, and the calibrated sorting-zone overlay. The boxes and scores were already present in the source image.
+
+This is a historical screenshot, not a fresh live camera capture or a benchmark. It is separate from the offline inference clip described above; the exact checkpoint used for the screenshot has not been established. Extraction details and the image fingerprint are in `media/overhead-camera-example.json`.

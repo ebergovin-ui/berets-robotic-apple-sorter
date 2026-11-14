@@ -16,6 +16,10 @@ The arm removes the full tray, moves it to the colour stack, picks up an empty t
 
 ## Computer vision
 
+![Red and green apples detected by the installed overhead camera](media/berets-overhead-camera-detection.png)
+
+This screenshot comes from the project report. It shows the camera mounted above the conveyor, with red and green apple detections and the sorting zones drawn in the operator interface.
+
 ![Actual predictions from the trained apple-colour model on recorded footage](media/berets-detection-example.gif)
 
 The model has three classes: **green**, **red** and **yellow**. This example runs `apple_sorting_v3_best.pt` on the recorded sorting video, using a confidence threshold of 0.65. The boxes and scores are the model's actual output. It is an offline replay, rather than a recording of live inference on the Raspberry Pi.

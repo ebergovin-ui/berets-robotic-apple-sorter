@@ -1,0 +1,12 @@
+{
+  "file": "berets-overhead-camera-detection.png",
+  "sha256": "e89ae30d21e7718623644b83ef356fb57347e7196b97d3fb95eb4bb16d70b723",
+  "dimensions_px": [
+    1131,
+    636
+  ],
+  "source": "Project report, embedded image word/media/image49.png",
+  "description": "Archived operator-interface screenshot showing the installed overhead camera, red and green apple detections, and calibrated sorting zones.",
+  "processing": "Extracted unchanged from the project report; no boxes, scores or camera imagery were added.",
+  "limits": "Historical screenshot, not a new live capture or an accuracy benchmark. The checkpoint used for this archived screenshot is not established by the image alone."
+}
