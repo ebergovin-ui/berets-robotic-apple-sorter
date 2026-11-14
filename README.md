@@ -1,130 +1,81 @@
-# BERETS
+# BERETS - robotic apple sorter
 
-**BERETS** — учебно-демонстрационная робототехническая платформа для автоматической сортировки яблок по цветовым категориям. Комплекс объединяет компьютерное зрение, конвейер, сервоприводные заслонки, манипулятор на линейной оси и защищённый операторский веб-интерфейс.
+I worked on BERETS with A. G. Perets at the National Children's Technopark in Belarus. We built a demonstration system that sorts apples by colour and uses a robot arm on a linear rail to replace collection trays.
 
-> Репозиторий содержит очищенную публичную редакцию программного обеспечения. Учётные записи, секреты, сетевые параметры, обучающие данные и веса модели в него не включены. Маршрутные точки приведены только как отключённый пример и требуют повторной калибровки на каждом механизме.
+This repository contains the sanitised **BERETS Classic** software and project documentation. The physical prototype and the browser visualisation are shown separately below.
 
-![Операторский интерфейс и цифровой двойник BERETS](media/berets-dashboard.png)
+[Русское описание и подробная инструкция](README.ru.md)
 
-## Возможности
+## Physical prototype
 
-- распознавание красных, зелёных и жёлтых яблок моделью YOLO;
-- сопровождение объектов и защита от повторного подсчёта;
-- управление тремя сортировочными заслонками и дозатором;
-- контроль наличия приёмных контейнеров;
-- автоматическая замена заполненного контейнера пустым;
-- четырёхосевой манипулятор на линейной рельсе;
-- редактируемые маршрутные точки и высотные профили стопок;
-- интерактивный трёхмерный цифровой двойник;
-- роли администратора, оператора и наблюдателя;
-- журнал событий, диагностика, уведомления и голосовое сопровождение;
-- безопасный демонстрационный режим без подключения GPIO и UART;
-- 146 автоматических программных проверок в исходной редакции проекта.
+![Real apples passing through the conveyor and sorting gates](media/berets-sorting-demo.gif)
 
-Численные показатели повторяемости и производительности будут опубликованы после отдельной серии воспроизводимых испытаний.
+Recorded operation of the actual sorting mechanism. This short preview shows the conveyor and colour gates; it is not a measurement of classification accuracy or throughput.
 
-## Архитектура
+[Watch the full sorting recording - MP4, silent](media/berets-physical-sorting.mp4)
+
+## How it works
+
+1. A feeder releases apples onto the conveyor.
+2. A camera and a YOLO model classify them as green, red or yellow. Object tracking helps avoid counting the same detection twice.
+3. Gates direct apples into the corresponding trays.
+4. When the configured tray count is reached, feeding pauses. The arm moves the full tray to its stack, brings an empty tray and clears the conveyor area before feeding resumes.
+
+The demonstration configuration uses two apples per tray. Container sensors detect whether a tray is present; they do not independently count apples. Colour classification does not establish variety, ripeness or internal quality.
+
+## Browser visualisation
+
+![Recorded browser visualisation of the arm and tray handling](media/berets-digital-twin.gif)
+
+The browser scene shows the machine layout and arm movement. It is a visualisation, not evidence of a Gazebo physics run or a measured physical trajectory. The footage above shows a recorded interface and may differ from this Classic release.
+
+![Operator dashboard and digital twin](media/berets-dashboard.png)
+
+## Engineering
+
+- Raspberry Pi, Python, OpenCV and YOLO for vision and control.
+- A conveyor, feeder, three sorting gates and tray-presence sensors.
+- A four-axis arm mounted on a linear rail with 347 mm of usable travel.
+- Saved waypoints for automatic tray handling; inverse kinematics for manual coordinate commands.
+- A Flask operator interface with camera view, calibration, routes, diagnostics and access roles.
+- Fusion 360 modelling and 3D-printed mechanical parts.
+
+The project also includes separate work on Ubuntu, ROS 2 and Gazebo. Those sources are not included in this Classic release.
 
 ```mermaid
 flowchart LR
-    Camera[Камера] --> Vision[OpenCV и YOLO]
-    Vision --> Dispatcher[Диспетчер сортировки]
-    Web[Веб-интерфейс] <--> Dispatcher
-    Dispatcher --> Hardware[Аппаратный шлюз]
-    Hardware --> Gates[Заслонки и дозатор]
-    Hardware --> Conveyor[Конвейер]
-    Hardware --> Rail[Линейная рельса]
-    Hardware --> Arm[Манипулятор]
-    Sensors[Датчики контейнеров и концевики] --> Hardware
-    Dispatcher --> Twin[Цифровой двойник]
+    Camera --> Vision[OpenCV / YOLO]
+    Vision --> Controller[Sorting controller]
+    UI[Operator interface] <--> Controller
+    Controller --> Hardware[Hardware gateway]
+    Hardware --> Conveyor[Feeder and conveyor]
+    Hardware --> Gates[Sorting gates]
+    Hardware --> Arm[Arm and linear rail]
+    Sensors[Tray sensors and endstops] --> Hardware
+    Controller --> View[Browser visualisation]
 ```
 
-Единственным программным владельцем UART и GPIO является аппаратный шлюз. HTTP-обработчики передают ему задания через внутренние контроллеры и не формируют импульсы STEP или пакеты сервоприводов напрямую.
+## What has been demonstrated
 
-Подробности: [архитектура](docs/ARCHITECTURE.md), [аппаратная часть](docs/HARDWARE.md), [безопасный запуск](docs/SAFE_START.md).
+The recordings show the physical sorter and a separate browser view. A full tray-replacement cycle was reported as tested during project development. I have not published a repeatable benchmark for accuracy, cycle time, positioning repeatability or long-term reliability yet. Software checks and a moving 3D scene do not replace those measurements.
 
-## Состав репозитория
+## Explore the code
 
-```text
-software/flask_app/      основной веб-интерфейс и управление комплексом
-software/apple_sorting/  отдельные утилиты проверки камеры и модели
-docs/                    архитектура, безопасность и план развития
-media/                   изображения для документации
-```
+| Folder | Contents |
+| --- | --- |
+| `software/flask_app/` | Operator interface and machine control |
+| `software/apple_sorting/` | Camera and vision utilities |
+| `docs/` | Architecture, hardware and safe setup |
+| `media/` | Physical recording, GIF previews and dashboard |
 
-Обученные веса YOLO и исходный набор изображений не публикуются. Путь к собственным весам задаётся переменной `BERETS_YOLO_MODEL`.
+[Architecture](docs/ARCHITECTURE.md) · [Hardware](docs/HARDWARE.md) · [Safe setup](docs/SAFE_START.md) · [Development notes](docs/ROADMAP.md)
 
-## Безопасный локальный запуск
+Real actuators are disabled in the public configuration. Start with the [setup instructions](README.ru.md#безопасный-локальный-запуск). Model weights, training images, accounts, secrets, network settings and calibrated routes are not included. Routes must be calibrated for each physical machine.
 
-По умолчанию все реальные исполнительные механизмы отключены.
+## Authors and use of materials
 
-```bash
-cd software/flask_app
-python3 -m venv .venv
-source .venv/bin/activate
-python3 -m pip install -r requirements.txt
-cp berets.env.example berets.env
-```
+Project authors: **Yahor Biarhovin** (Берговин Егор Владимирович; [ebergovin-ui](https://github.com/ebergovin-ui)) and **A. G. Perets** (Перец Алексей Геннадьевич).
 
-Создайте уникальные секреты:
+Supervisors: A. M. Ocheretniy and S. S. Prokhorovich, National Children's Technopark.
 
-```bash
-python3 -c "import secrets; print(secrets.token_urlsafe(48))"
-python3 -c "import secrets; print(secrets.token_urlsafe(18))"
-```
-
-Первую строку сохраните как `BERETS_SECRET_KEY`, вторую — как `BERETS_SYSTEM_PASSWORD` в локальном `berets.env`. Этот файл исключён из Git.
-
-```bash
-set -a
-source berets.env
-set +a
-python3 pr3.py
-```
-
-Откройте `http://127.0.0.1:5000`. При первом входе создайте личную учётную запись администратора.
-
-Файлы `manipulator_routes.example.json` и `vision_zones.example.json` предназначены для изучения структуры. Для собственного стенда создайте рабочие копии без суффикса `.example` и обязательно откалибруйте их заново.
-
-## Проверка
-
-```bash
-cd software/flask_app
-python3 -m pytest -q
-python3 -m compileall -q .
-```
-
-Автоматические проверки не подтверждают безопасность физического движения. Испытания с реальным оборудованием выполняются поузлово, на малой скорости, без груза и с возможностью немедленного отключения силового питания.
-
-## Реальное оборудование
-
-Публичная конфигурация содержит только отключённые флаги `BERETS_REAL_*`. Не включайте их все одновременно. Сначала проверьте напряжения, полярность, UART, каждый датчик, каждый привод, концевики и направление рельсы.
-
-Критические ограничения:
-
-- GPIO Raspberry Pi работает только с логическими уровнями 3,3 В;
-- силовое питание приводов не проходит через Raspberry Pi;
-- TMC2209 и шаговый двигатель нельзя соединять или разъединять под напряжением;
-- программная кнопка не заменяет аппаратную аварийную остановку;
-- перед первым абсолютным перемещением рельса должна найти исходное положение;
-- подключение к интерфейсу из интернета без отдельного защищённого шлюза не поддерживается.
-
-## План развития
-
-Текущая редакция фиксируется как **BERETS Classic**. Следующее поколение планируется как отдельная система на Ubuntu 24.04 ARM64, ROS 2 Jazzy и Gazebo Harmonic с URDF-моделью, RViz, записью событий и переключением между симуляцией и физическим оборудованием.
-
-Подробнее: [ROADMAP.md](docs/ROADMAP.md).
-
-## Безопасность
-
-Не публикуйте журналы, `.env`, `users.json`, маршрутные точки конкретного стенда, сетевые адреса и ключи. Инструкция по ответственному сообщению об уязвимостях находится в [SECURITY.md](SECURITY.md).
-
-## Использование материалов
-
-Права на оригинальный код, документацию и модели сохраняются за авторами проекта. Открытая или коммерческая лицензия для BERETS пока не предоставлена. Для распространения, коммерческого использования или создания производного продукта требуется отдельное письменное разрешение.
-
-В составе трёхмерного просмотрщика используется Three.js по лицензии MIT. Уведомление приведено в [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
-
-## Автор
-
-Проект BERETS — разработка [ebergovin-ui](https://github.com/ebergovin-ui).
+Rights to the original code, documentation and models remain with their authors. No open-source or commercial licence has been granted for BERETS. Redistribution, commercial use and derivative products require separate written permission. Third-party components keep their own licences; see [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
