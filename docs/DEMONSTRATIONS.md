@@ -1,20 +1,16 @@
 # Demonstration recordings
 
-## Complete tray cycle
+## Full sorting and tray-replacement cycle
 
-The animation in the README was recorded directly from the original CAD viewer in `software/flask_app/static/digital_twin/`. It uses the viewer's existing calculated route and container actions. The capture utility changes the camera, disables atmospheric fog, adds English captions and preserves the render buffer for recording. It does not change the trajectory poses, attach hardware or call the machine-control API.
+The README animation is a direct WebGL canvas recording from the V2 CAD viewer. The scenario loads four apples into an opaque hopper, feeds red → yellow → green → red, and replaces the red tray at full-stack level 1 using empty-stack level 6. All four fruit objects are present from the initial pour; the same objects continue through feeding and sorting.
 
-The sequence starts with two green apples in a tray, moves that tray to the filled stack, picks up the next empty tray, installs it at the station and returns to standby. The final recorded state contains one filled green tray, a replacement tray at the green station and five trays left in the empty stack.
+The recording uses the project's saved 29-point visual arm route and timings. The camera moves between front and side views. The fruit paths use CAD constraints for the hopper, returning claw and sorting gates; belt traction and a bounded chute/fall continuation complete the display. Fruit is not moved sideways before gate contact.
 
-To make another recording:
+The full MP4 is 1920×1080, 30 fps and approximately 78.5 seconds. The GIF is a lower-resolution preview of the same complete sequence. The red tray ends in the filled stack with two apples; an empty tray replaces it, and five trays remain in the empty stack.
 
-```bash
-python tools/record_demo.py
-```
+This is a contact-driven 3D illustration, not a calibrated rigid-body simulation, Gazebo capture or hardware recording. ROS, Gazebo, live camera and physical actuators were not running for the capture. The public manifest in `media/full-cycle-capture.json` records the scenario and video fingerprint without publishing private route data.
 
-Open `http://127.0.0.1:8941/presentation`, wait for the models to load and press **Record full cycle**. The browser records its WebGL canvas and writes the WebM recording, a PNG and a state manifest to the local `recordings/` folder. The server binds only to the local computer. Python's standard library is sufficient for this utility.
-
-The published recording uses the viewer's 125% animation-speed setting. Playback is not a measurement of the physical machine's cycle time. The browser viewer is not a Gazebo physics simulation.
+For an interactive view, run `python tools/serve_model.py`; see [MODEL_VIEWER.md](MODEL_VIEWER.md). The earlier Classic recording tool remains in `tools/record_demo.py`, but it does not generate this V2 film.
 
 ## Detection example
 

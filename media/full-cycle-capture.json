@@ -1,11 +1,124 @@
 {
-  "viewer": "BERETS Classic CAD browser visualisation",
-  "colour": "green",
-  "completed": true,
-  "containerState": {
+  "scenario": [
+    "red",
+    "yellow",
+    "green",
+    "red"
+  ],
+  "color": "red",
+  "full": 1,
+  "empty": 6,
+  "duration": 78.4732949087416,
+  "canvas": [
+    1920,
+    1080
+  ],
+  "frames": 9814,
+  "largest_gap_ms": 112.39999999999418,
+  "events": [
+    {
+      "t": 9.766900000023842,
+      "event": "apple_landed",
+      "color": "red"
+    },
+    {
+      "t": 18.000000000023842,
+      "event": "apple_landed",
+      "color": "yellow"
+    },
+    {
+      "t": 21.408300000023843,
+      "event": "apple_landed",
+      "color": "green"
+    },
+    {
+      "t": 25.17490000002384,
+      "event": "apple_landed",
+      "color": "red"
+    },
+    {
+      "t": 31.274800000023838,
+      "event": "take_full",
+      "point": 4
+    },
+    {
+      "t": 45.47460000002384,
+      "event": "place_full",
+      "point": 11
+    },
+    {
+      "t": 53.670300000023836,
+      "event": "take_empty",
+      "point": 18
+    },
+    {
+      "t": 62.37430000002384,
+      "event": "place_empty",
+      "point": 25
+    }
+  ],
+  "contact_audits": [
+    {
+      "color": "red",
+      "slot": 1,
+      "claw_contact": 1.4583333333333333,
+      "claw_return_start": 1.2,
+      "gate_open_start": 3.875,
+      "gate_contact": 4.058333333333334,
+      "gate_lead": 0.18333333333333357,
+      "chute_start": 4.366666666666666,
+      "landed_at": 5.766666666666667,
+      "max_early_feed_mm": 9.71445146547012e-14,
+      "max_precontact_sideways_mm": 0,
+      "description": "CAD side-face nonpenetration with belt traction; authored chute continuation"
+    },
+    {
+      "color": "yellow",
+      "slot": 1,
+      "claw_contact": 1.5625,
+      "claw_return_start": 1.2,
+      "gate_open_start": 7.116666666666666,
+      "gate_contact": 7.3,
+      "gate_lead": 0.18333333333333357,
+      "chute_start": 7.608333333333333,
+      "landed_at": 9,
+      "max_early_feed_mm": 7.244417918960238e-14,
+      "max_precontact_sideways_mm": 0,
+      "description": "CAD side-face nonpenetration with belt traction; authored chute continuation"
+    },
+    {
+      "color": "green",
+      "slot": 1,
+      "claw_contact": 1.5083333333333333,
+      "claw_return_start": 1.2,
+      "gate_open_start": 5.495833333333334,
+      "gate_contact": 5.679166666666666,
+      "gate_lead": 0.18333333333333268,
+      "chute_start": 5.9875,
+      "landed_at": 7.4,
+      "max_early_feed_mm": 1.3964254612015912e-13,
+      "max_precontact_sideways_mm": 0,
+      "description": "CAD side-face nonpenetration with belt traction; authored chute continuation"
+    },
+    {
+      "color": "red",
+      "slot": 0,
+      "claw_contact": 1.5666666666666667,
+      "claw_return_start": 1.2,
+      "gate_open_start": 3.875,
+      "gate_contact": 4.058333333333334,
+      "gate_lead": 0.18333333333333357,
+      "chute_start": 4.370833333333334,
+      "landed_at": 6.166666666666667,
+      "max_early_feed_mm": 1.5328517645723045e-13,
+      "max_precontact_sideways_mm": 0,
+      "description": "CAD side-face nonpenetration with belt traction; authored chute continuation"
+    }
+  ],
+  "final_state": {
     "stations": {
-      "red": "W1",
-      "green": "BL1",
+      "red": "BL1",
+      "green": "W2",
       "yellow": "W3"
     },
     "emptyStack": [
@@ -18,13 +131,13 @@
     ],
     "filledStacks": {
       "red": [
-        null,
+        "W1",
         null,
         null,
         null
       ],
       "green": [
-        "W2",
+        null,
         null,
         null,
         null
@@ -40,25 +153,25 @@
       {
         "id": "W1",
         "shellColor": "#edf1f2",
-        "state": "station",
+        "state": "filled_stack",
         "appleClass": "red",
-        "fruitCount": 0,
-        "slot": "red"
+        "fruitCount": 2,
+        "slot": "red:0"
       },
       {
         "id": "W2",
         "shellColor": "#edf1f2",
-        "state": "filled_stack",
+        "state": "station",
         "appleClass": "green",
-        "fruitCount": 2,
-        "slot": "green:0"
+        "fruitCount": 1,
+        "slot": "green"
       },
       {
         "id": "W3",
         "shellColor": "#edf1f2",
         "state": "station",
         "appleClass": "yellow",
-        "fruitCount": 0,
+        "fruitCount": 1,
         "slot": "yellow"
       },
       {
@@ -105,9 +218,9 @@
         "id": "BL1",
         "shellColor": "#2f6fff",
         "state": "station",
-        "appleClass": "green",
+        "appleClass": "red",
         "fruitCount": 0,
-        "slot": "green"
+        "slot": "red"
       },
       {
         "id": "BL2",
@@ -135,68 +248,29 @@
       }
     ]
   },
-  "stages": [
-    {
-      "time_seconds": 0,
-      "stage": "Two apples collected. Pause feeding for tray replacement."
-    },
-    {
-      "time_seconds": 1.0,
-      "stage": "Approach the full tray"
-    },
-    {
-      "time_seconds": 2.442,
-      "stage": "Insert forks under the full tray"
-    },
-    {
-      "time_seconds": 3.288,
-      "stage": "Lift and retract the full tray"
-    },
-    {
-      "time_seconds": 4.373,
-      "stage": "Move through the clearance corridor"
-    },
-    {
-      "time_seconds": 5.547,
-      "stage": "Place the full tray in its colour stack"
-    },
-    {
-      "time_seconds": 7.149,
-      "stage": "Withdraw the forks"
-    },
-    {
-      "time_seconds": 7.865,
-      "stage": "Approach the empty-tray stack"
-    },
-    {
-      "time_seconds": 9.29,
-      "stage": "Insert forks under the next empty tray"
-    },
-    {
-      "time_seconds": 10.012,
-      "stage": "Lift the replacement tray"
-    },
-    {
-      "time_seconds": 11.175,
-      "stage": "Install empty tray at the station"
-    },
-    {
-      "time_seconds": 12.808,
-      "stage": "Withdraw from the new tray"
-    },
-    {
-      "time_seconds": 13.532,
-      "stage": "Return to standby"
-    },
-    {
-      "time_seconds": 14.814,
-      "stage": "Replacement installed. Ready for the next apples."
-    }
-  ],
-  "recording_method": "Direct WebGL canvas capture using browser MediaRecorder; no phone or desktop recording.",
-  "playback_note": "Viewer trajectory speed 125%. This is a browser visualisation, not a Gazebo physics validation or physical timing measurement.",
-  "renderer_source": "software/flask_app/static/digital_twin/viewer.bundle.js",
-  "renderer_source_sha256": "86ff0acef327324b79d1e33433b4dc02a9853baceec13f188874fa5839810b30",
-  "capture_changes": "Capture buffer preserved; camera moved back; atmospheric fog disabled for clarity; English stage labels. Trajectory poses and actions unchanged.",
-  "trimmed_initial_idle_seconds": 2.941
+  "animation_routes_sha256": "85af9d8621a08ff99575d26667977ac80fcf6cfdd193f232dd207a536b7fc609",
+  "description": "Contact-driven 3D demonstration: CAD claw/gate side-face constraints, belt traction and authored chute continuation; V2 saved arm poses/times. Not a validated rigid-body simulation or hardware recording.",
+  "mp4_sha256": "ce5f85288567ab5c2b9a0058bad47221efb95dff4829efd1203ba40a38547cd6",
+  "file": "berets-full-cycle.mp4",
+  "recording_mode": "V2 CAD viewer; offline adapter, ROS/Gazebo/hardware not running",
+  "preview": {
+    "file": "berets-digital-twin.gif",
+    "width": 560,
+    "fps": 6,
+    "complete_sequence": true
+  },
+  "hopper_validation": {
+    "frames": 721,
+    "fruit_ids": [
+      "film_0",
+      "film_1",
+      "film_2",
+      "film_3"
+    ],
+    "conserved_all_frames": true,
+    "minimum_pair_separation_scaled_mm": 72.54699137466297,
+    "minimum_hopper_wall_clearance_scaled_mm": 35.99999999999996,
+    "largest_hopper_step_30fps_mm": 8.637067725728706,
+    "scope": "Visual ellipsoid/CAD constraints; not calibrated contact dynamics"
+  }
 }

@@ -4,6 +4,10 @@
 
 Трёхмерный просмотрщик включает Three.js revision 180.
 
+The standalone model demo in `demo/` uses the same bundled Three.js engine,
+OrbitControls and GLTFLoader. `tools/build_model_demo.py` extracts that engine
+from the existing viewer; no additional third-party dependency is downloaded.
+
 The MIT License
 
 Copyright © 2010-2025 three.js authors

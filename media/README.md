@@ -2,9 +2,9 @@
 
 | File | Content |
 | --- | --- |
-| `berets-digital-twin.gif` | Complete tray cycle, captured directly from the local CAD viewer |
+| `berets-digital-twin.gif` | Full V2 sequence: hopper loading, four apples sorted and red tray replaced; 560 px / 6 fps preview |
 | `berets-full-cycle.mp4` | Full-resolution version of that recording |
-| `berets-full-cycle-poster.png` | Final frame of the completed cycle |
+| `berets-full-cycle-poster.png` | Frame showing apples settled in the opaque hopper |
 | `full-cycle-capture.json` | Recorded stages, final container state and capture method |
 | `berets-detection-example.gif` / `.mp4` | Actual offline model inference on recorded sorter footage |
 | `berets-detection-red-green.jpg` | Still prediction example: red and green |
