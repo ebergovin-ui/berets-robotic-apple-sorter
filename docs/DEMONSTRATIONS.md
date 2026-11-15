@@ -4,9 +4,9 @@
 
 The README animation is a direct WebGL canvas recording from the V2 CAD viewer. The scenario loads four apples into an opaque hopper, feeds red → yellow → green → red, and replaces the red tray at full-stack level 1 using empty-stack level 6. All four fruit objects are present from the initial pour; the same objects continue through feeding and sorting.
 
-The recording uses the project's saved 29-point visual arm route and timings. The camera moves between front and side views. The fruit paths use CAD constraints for the hopper, returning claw and sorting gates; belt traction and a bounded chute/fall continuation complete the display. Fruit is not moved sideways before gate contact.
+The arm waits in HOME during sorting, then makes a smooth approach to the first saved pose. The recording then uses the project's unchanged 29-point visual arm route and timings. The camera moves between front and side views. The fruit paths use CAD constraints for the hopper, returning claw and sorting gates; belt traction and a bounded chute/fall continuation complete the display. Fruit is not moved sideways before gate contact.
 
-The full MP4 is 1920×1080, 30 fps and approximately 78.5 seconds. The GIF is a lower-resolution preview of the same complete sequence. The red tray ends in the filled stack with two apples; an empty tray replaces it, and five trays remain in the empty stack.
+The full MP4 is 1920×1080, 30 fps and approximately 87.6 seconds. The GIF is a lower-resolution preview of the same complete sequence. The red tray ends in the filled stack with two apples; an empty tray replaces it, and five trays remain in the empty stack.
 
 This is a contact-driven 3D illustration, not a calibrated rigid-body simulation, Gazebo capture or hardware recording. ROS, Gazebo, live camera and physical actuators were not running for the capture. The public manifest in `media/full-cycle-capture.json` records the scenario and video fingerprint without publishing private route data.
 

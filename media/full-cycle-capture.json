@@ -8,55 +8,60 @@
   "color": "red",
   "full": 1,
   "empty": 6,
-  "duration": 78.4732949087416,
+  "duration": 87.57992315081653,
   "canvas": [
     1920,
     1080
   ],
-  "frames": 9814,
-  "largest_gap_ms": 112.39999999999418,
+  "frames": 20915,
+  "largest_gap_ms": 25.10000000000582,
   "events": [
     {
-      "t": 9.766900000023842,
+      "t": 9.76859999999404,
       "event": "apple_landed",
       "color": "red"
     },
     {
-      "t": 18.000000000023842,
+      "t": 18.00179999999404,
       "event": "apple_landed",
       "color": "yellow"
     },
     {
-      "t": 21.408300000023843,
+      "t": 21.401699999994037,
       "event": "apple_landed",
       "color": "green"
     },
     {
-      "t": 25.17490000002384,
+      "t": 25.16829999999404,
       "event": "apple_landed",
       "color": "red"
     },
     {
-      "t": 31.274800000023838,
+      "t": 40.37649999999404,
       "event": "take_full",
       "point": 4
     },
     {
-      "t": 45.47460000002384,
+      "t": 54.576299999994035,
       "event": "place_full",
       "point": 11
     },
     {
-      "t": 53.670300000023836,
+      "t": 62.77609999999404,
       "event": "take_empty",
       "point": 18
     },
     {
-      "t": 62.37430000002384,
+      "t": 71.47599999999403,
       "event": "place_empty",
       "point": 25
     }
   ],
+  "home_approach": {
+    "start": 25.616666666666667,
+    "duration": 9.106628242074928,
+    "description": "HOME to first saved pose; other content unchanged"
+  },
   "contact_audits": [
     {
       "color": "red",
@@ -250,7 +255,7 @@
   },
   "animation_routes_sha256": "85af9d8621a08ff99575d26667977ac80fcf6cfdd193f232dd207a536b7fc609",
   "description": "Contact-driven 3D demonstration: CAD claw/gate side-face constraints, belt traction and authored chute continuation; V2 saved arm poses/times. Not a validated rigid-body simulation or hardware recording.",
-  "mp4_sha256": "ce5f85288567ab5c2b9a0058bad47221efb95dff4829efd1203ba40a38547cd6",
+  "mp4_sha256": "f30fdf9153c3dc22e7f67f74bc8550e7adc0fc04953fd93db0e34cfbf66340d0",
   "file": "berets-full-cycle.mp4",
   "recording_mode": "V2 CAD viewer; offline adapter, ROS/Gazebo/hardware not running",
   "preview": {
@@ -272,5 +277,14 @@
     "minimum_hopper_wall_clearance_scaled_mm": 35.99999999999996,
     "largest_hopper_step_30fps_mm": 8.637067725728706,
     "scope": "Visual ellipsoid/CAD constraints; not calibrated contact dynamics"
+  },
+  "home_approach_validation": {
+    "original_timeline_unchanged": true,
+    "original_route_unchanged": true,
+    "home_matches_saved_final_home": true,
+    "approach_start": 25.616666666666667,
+    "approach_duration": 9.106628242074928,
+    "duration": 87.57992315081653,
+    "scope": "Display-only approach. No saved routes, other motion, camera path or hardware changed."
   }
 }
