@@ -1,46 +1,65 @@
-# BERETS
+# BERETS - Роботизированный комплекс сортировки яблок
 
-BERETS сортирует красные, зелёные и жёлтые яблоки с помощью YOLO и OpenCV на Raspberry Pi 5. Поворотный дозатор подаёт яблоки на конвейер, сервоприводные заслонки направляют их в контейнеры. Четырёхосевой манипулятор на линейной оси заменяет заполненные контейнеры пустыми.
+[English](README.md) | [Интерактивная 3D-модель](https://ebergovin-ui.github.io/berets-robotic-apple-sorter/demo/)
 
-[English](README.md) · [Интерактивная 3D-модель](https://ebergovin-ui.github.io/berets-robotic-apple-sorter/demo/)
+![Собранный физический стенд BERETS с 4-осевым манипулятором, линейной рельсой, конвейером и лотками](media/berets-hardware-overview.jpg)
 
-## Компоненты
+BERETS - это реальный физический стенд автоматической сортировки на базе Raspberry Pi 5, собранный нами с нуля. Поворотный дозатор подаёт яблоки на конвейерную ленту, верхняя камера в реальном времени распознаёт красные, зелёные и жёлтые яблоки (обученная модель YOLO + OpenCV), а три заслонки на сервоприводах направляют их в нужные контейнеры. Когда контейнер заполняется, 4-осевой манипулятор на линейной рельсе заменяет его на пустой.
 
-| Компонент | Оборудование / ПО |
+В проекте я занимался 3D-моделированием и печатью деталей в Fusion 360, программной частью на Python, обучением и настройкой компьютерного зрения, веб-интерфейсом с 3D-двойником (Flask + Three.js) и переносом второй версии архитектуры на Ubuntu, ROS 2 Jazzy и Gazebo Harmonic.
+
+## Живой прототип и работа сортировки
+
+![Крупный план конвейера, сортировочных заслонок и отсортированных яблок](media/berets-physical-prototype.jpg)
+
+![Реальная работа сортировочного конвейера](media/berets-sorting-demo.gif)
+
+Полная запись физического прогона: [berets-physical-sorting.mp4](https://ebergovin-ui.github.io/berets-robotic-apple-sorter/media/berets-physical-sorting.mp4)
+
+## Компьютерное зрение (YOLO + OpenCV)
+
+Верхняя камера Logitech C270 отслеживает яблоки на ленте и определяет момент срабатывания каждой заслонки прямо на Raspberry Pi 5.
+
+![Кадр с верхней камеры с детекциями и рабочими зонами](media/berets-overhead-camera-detection.png)
+
+![Работа обученной модели YOLO на записи с физического стенда](media/berets-detection-example.gif)
+
+[Видео распознавания](https://ebergovin-ui.github.io/berets-robotic-apple-sorter/media/berets-detection-example.mp4) | [Лог предсказаний (JSON)](media/detection-example.json) *(веса модели и обучающий датасет не выложены в публичный репозиторий)*
+
+## Веб-интерфейс, 3D-двойник и кинематика
+
+Локальный веб-интерфейс (Flask + Three.js) показывает состояние линии, счётчик лотков, кнопку экстренного останова и текущее положение манипулятора в 3D.
+
+![Веб-интерфейс BERETS на Flask и Three.js с 3D-двойником](media/berets-dashboard.png)
+
+<a href="https://ebergovin-ui.github.io/berets-robotic-apple-sorter/media/berets-full-cycle.mp4"><img src="media/berets-digital-twin.gif" width="1000" alt="Полный цикл сортировки и замены контейнера в CAD-анимации"></a>
+
+[Полное видео CAD-анимации](https://ebergovin-ui.github.io/berets-robotic-apple-sorter/media/berets-full-cycle.mp4) | [Открыть интерактивную 3D-модель в браузере](https://ebergovin-ui.github.io/berets-robotic-apple-sorter/demo/)
+
+### Рабочая область и обратная кинематика манипулятора
+
+![3D-визуализация рабочей области 4-осевого манипулятора](media/berets-workspace-3d.png)
+
+![Аналитическое решение обратной задачи кинематики](media/berets-inverse-kinematics.png)
+
+## Оборудование и стек
+
+| Узел | Состав |
 | --- | --- |
-| Вычислитель | Raspberry Pi 5, Python |
-| Компьютерное зрение | Logitech C270, YOLO, OpenCV |
-| Сервоприводы | Hiwonder LX-224HV; на плече — Hiwonder HTD-45H; шина UART |
+| Контроллер | Raspberry Pi 5, Python |
+| Компьютерное зрение | Logitech C270, обученная YOLO, OpenCV |
+| Сервоприводы | Hiwonder LX-224HV + HTD-45H в плече, шина UART |
 | Линейная ось | Шаговый двигатель NEMA 17, драйвер TMC2209 |
-| Механизмы | Поворотный дозатор, конвейер, три заслонки, манипулятор и стопки контейнеров |
-| Веб-интерфейс | Flask, JavaScript, Three.js |
-| Разработка V2 | Ubuntu, ROS 2 Jazzy, ros2_control, Gazebo Harmonic |
-| Конструкция | Fusion 360, 3D-печать |
+| Механика | Поворотный дозатор, конвейер, 3 заслонки, 4-осевой манипулятор, стопки лотков |
+| Веб-интерфейс и 3D | Flask, JavaScript, Three.js |
+| Версия V2 | Ubuntu Linux, ROS 2 Jazzy, `ros2_control`, Gazebo Harmonic ([подробнее](docs/ROS2.md)) |
+| Проектирование | Fusion 360, 3D-печать (Bambu Lab) |
 
-Опубликованы [исходники управления Classic](software/flask_app/) и [утилиты компьютерного зрения](software/apple_sorting/). [Реализация на ROS 2](docs/ROS2.md) находится в отдельном рабочем пространстве и сюда не включена.
-
-## Сортировка и замена контейнера
-
-<a href="https://ebergovin-ui.github.io/berets-robotic-apple-sorter/media/berets-full-cycle.mp4"><img src="media/berets-digital-twin.gif" width="1000" alt="Полный цикл сортировки и замены контейнера — CAD-анимация"></a>
-
-[Полное видео](https://ebergovin-ui.github.io/berets-robotic-apple-sorter/media/berets-full-cycle.mp4) · CAD-анимация; физическая работа комплекса показана отдельно ниже.
-
-## Компьютерное зрение
-
-![Распознавание и рабочие зоны на кадре верхней камеры комплекса](media/berets-overhead-camera-detection.png)
-
-![Предсказания YOLO на записи физического прототипа](media/berets-detection-example.gif)
-
-[Видео распознавания](media/berets-detection-example.mp4) · [Предсказания модели](media/detection-example.json). Веса и обучающий набор не опубликованы.
-
-## Физический прототип
-
-![Реальная сортировка яблок](media/berets-sorting-demo.gif)
-
-[Видео физической сортировки](media/berets-physical-sorting.mp4)
+Исходники: [Управление Classic и Flask UI](software/flask_app/) | [Утилиты компьютерного зрения](software/apple_sorting/) | [Документация по железу](docs/HARDWARE.md)
 
 ## Авторы
 
-Берговин Егор Владимирович ([ebergovin-ui](https://github.com/ebergovin-ui)) и Перец Алексей Геннадьевич. Руководители: Очеретний А. М. и Прохорович С. С., Национальный детский технопарк.
+Берговин Егор Владимирович ([ebergovin-ui](https://github.com/ebergovin-ui)) и Перец Алексей Геннадьевич.
+Руководители: Очеретний А. М. и Прохорович С. С., Национальный детский технопарк (Минск).
 
-Права на исходный код и модели сохраняются за авторами. [Лицензии сторонних компонентов](THIRD_PARTY_NOTICES.md).
+Права на исходный код и модели сохраняются за авторами. Сторонние компоненты перечислены в [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
