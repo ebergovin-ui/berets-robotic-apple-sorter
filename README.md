@@ -8,6 +8,16 @@ BERETS is a physical robotic sorting bench we built from scratch on a Raspberry 
 
 I designed and 3D-printed the mechanics in Fusion 360, wrote the Python control and vision stack, built a Flask + Three.js web dashboard with a live 3D digital twin, and started porting the V2 architecture to Ubuntu + ROS 2 Jazzy + Gazebo Harmonic.
 
+## Videos
+
+| Video | What it shows |
+| --- | --- |
+| [3D simulation of the full cycle](https://ebergovin-ui.github.io/berets-robotic-apple-sorter/media/berets-3d-simulation.mp4) | The complete cycle in 3D: feeding and sorting, removing the full container, then loading an empty one |
+| [Prototype running live](https://ebergovin-ui.github.io/berets-robotic-apple-sorter/media/berets-prototype-run.mp4) | The physical V2 bench working: feeder, conveyor, emergency stop and sorting gates |
+| [Full CAD cycle](https://ebergovin-ui.github.io/berets-robotic-apple-sorter/media/berets-full-cycle.mp4) | Sorting and tray replacement in the CAD model with the arm on the linear rail |
+| [Full physical test run](https://ebergovin-ui.github.io/berets-robotic-apple-sorter/media/berets-physical-sorting.mp4) | The conveyor and gates sorting real apples |
+| [Detection video](https://ebergovin-ui.github.io/berets-robotic-apple-sorter/media/berets-detection-example.mp4) | YOLO predictions on recorded prototype footage |
+
 ## Real Hardware & Sorting in Action
 
 ![Close-up of the conveyor, sorting gates, and sorted red, green, and yellow apples](media/berets-physical-prototype.jpg)
@@ -15,6 +25,8 @@ I designed and 3D-printed the mechanics in Fusion 360, wrote the Python control 
 ![Physical conveyor sorting apples live](media/berets-sorting-demo.gif)
 
 Watch the full physical test run: [berets-physical-sorting.mp4](https://ebergovin-ui.github.io/berets-robotic-apple-sorter/media/berets-physical-sorting.mp4)
+
+The V2 prototype running live — feeder, conveyor, emergency stop and gates: [berets-prototype-run.mp4](https://ebergovin-ui.github.io/berets-robotic-apple-sorter/media/berets-prototype-run.mp4)
 
 ## Computer Vision (YOLO + OpenCV)
 
@@ -35,6 +47,8 @@ We built a local web UI (Flask + Three.js) to monitor the line, trigger emergenc
 <a href="https://ebergovin-ui.github.io/berets-robotic-apple-sorter/media/berets-full-cycle.mp4"><img src="media/berets-digital-twin.gif" width="1000" alt="Full sorting and tray replacement cycle CAD animation"></a>
 
 [Full CAD cycle video](https://ebergovin-ui.github.io/berets-robotic-apple-sorter/media/berets-full-cycle.mp4) | [Open interactive 3D model in browser](https://ebergovin-ui.github.io/berets-robotic-apple-sorter/demo/)
+
+3D simulation of the full cycle — feeding and sorting, removing the full container, then loading an empty one: [berets-3d-simulation.mp4](https://ebergovin-ui.github.io/berets-robotic-apple-sorter/media/berets-3d-simulation.mp4)
 
 ### 4-DoF Arm Workspace & Analytical Inverse Kinematics
 

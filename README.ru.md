@@ -8,6 +8,16 @@ BERETS - это реальный физический стенд автомат�
 
 В проекте я занимался 3D-моделированием и печатью деталей в Fusion 360, программной частью на Python, обучением и настройкой компьютерного зрения, веб-интерфейсом с 3D-двойником (Flask + Three.js) и переносом второй версии архитектуры на Ubuntu, ROS 2 Jazzy и Gazebo Harmonic.
 
+## Видео
+
+| Видео | Что показано |
+| --- | --- |
+| [3D-симуляция полного цикла](https://ebergovin-ui.github.io/berets-robotic-apple-sorter/media/berets-3d-simulation.mp4) | Полный цикл в 3D: подача и сортировка, выгрузка заполненного контейнера, установка пустого |
+| [Живой запуск прототипа](https://ebergovin-ui.github.io/berets-robotic-apple-sorter/media/berets-prototype-run.mp4) | Работающий физический стенд V2: дозатор, конвейер, аварийный стоп и заслонки |
+| [Полное видео CAD-анимации](https://ebergovin-ui.github.io/berets-robotic-apple-sorter/media/berets-full-cycle.mp4) | Сортировка и замена контейнера в CAD-модели с манипулятором на линейной рельсе |
+| [Полная физическая запись прогона](https://ebergovin-ui.github.io/berets-robotic-apple-sorter/media/berets-physical-sorting.mp4) | Конвейер и заслонки, сортирующие реальные яблоки |
+| [Видео распознавания](https://ebergovin-ui.github.io/berets-robotic-apple-sorter/media/berets-detection-example.mp4) | Работа модели YOLO на записи с физического стенда |
+
 ## Живой прототип и работа сортировки
 
 ![Крупный план конвейера, сортировочных заслонок и отсортированных яблок](media/berets-physical-prototype.jpg)
@@ -15,6 +25,8 @@ BERETS - это реальный физический стенд автомат�
 ![Реальная работа сортировочного конвейера](media/berets-sorting-demo.gif)
 
 Полная запись физического прогона: [berets-physical-sorting.mp4](https://ebergovin-ui.github.io/berets-robotic-apple-sorter/media/berets-physical-sorting.mp4)
+
+Живой запуск прототипа V2 — дозатор, конвейер, аварийный стоп и заслонки: [berets-prototype-run.mp4](https://ebergovin-ui.github.io/berets-robotic-apple-sorter/media/berets-prototype-run.mp4)
 
 ## Компьютерное зрение (YOLO + OpenCV)
 
@@ -35,6 +47,8 @@ BERETS - это реальный физический стенд автомат�
 <a href="https://ebergovin-ui.github.io/berets-robotic-apple-sorter/media/berets-full-cycle.mp4"><img src="media/berets-digital-twin.gif" width="1000" alt="Полный цикл сортировки и замены контейнера в CAD-анимации"></a>
 
 [Полное видео CAD-анимации](https://ebergovin-ui.github.io/berets-robotic-apple-sorter/media/berets-full-cycle.mp4) | [Открыть интерактивную 3D-модель в браузере](https://ebergovin-ui.github.io/berets-robotic-apple-sorter/demo/)
+
+3D-симуляция полного цикла — подача и сортировка, выгрузка заполненного контейнера, установка пустого: [berets-3d-simulation.mp4](https://ebergovin-ui.github.io/berets-robotic-apple-sorter/media/berets-3d-simulation.mp4)
 
 ### Рабочая область и обратная кинематика манипулятора
 
