@@ -4,15 +4,17 @@
 
 ![Собранный физический стенд BERETS с 4-осевым манипулятором, линейной рельсой, конвейером и лотками](media/berets-hardware-overview.jpg)
 
-<a href="https://ebergovin-ui.github.io/berets-robotic-apple-sorter/media/berets-3d-simulation.mp4"><img src="media/berets-3d-simulation-poster.jpg" width="1000" alt="3D-симуляция полного цикла сортировки: манипулятор меняет заполненный контейнер, пока яблоки распределяются по красному, зелёному и жёлтому каналам"></a>
+<a href="https://ebergovin-ui.github.io/berets-robotic-apple-sorter/media/berets-3d-simulation.mp4"><img src="media/berets-3d-simulation.gif" width="1000" alt="Анимированная 3D-симуляция полного цикла сортировки: манипулятор меняет заполненный контейнер, пока яблоки распределяются по красному, зелёному и жёлтому каналам"></a>
 
-▶ **3D-симуляция полного цикла** — манипулятор заменяет заполненный контейнер, пока заслонки сортируют яблоки по трём цветовым каналам. [Смотреть видео](https://ebergovin-ui.github.io/berets-robotic-apple-sorter/media/berets-3d-simulation.mp4)
+▶ **3D-симуляция полного цикла** — анимация запускается сама: манипулятор заменяет заполненный контейнер, пока заслонки сортируют яблоки по трём цветовым каналам. Нажмите на анимацию, чтобы открыть полное видео. [Смотреть полное видео](https://ebergovin-ui.github.io/berets-robotic-apple-sorter/media/berets-3d-simulation.mp4)
 
 BERETS - это реальный физический стенд автоматической сортировки на базе Raspberry Pi 5, собранный нами с нуля. Поворотный дозатор подаёт яблоки на конвейерную ленту, верхняя камера в реальном времени распознаёт красные, зелёные и жёлтые яблоки (обученная модель YOLO + OpenCV), а три заслонки на сервоприводах направляют их в нужные контейнеры. Когда контейнер заполняется, 4-осевой манипулятор на линейной рельсе заменяет его на пустой.
 
 В проекте я занимался 3D-моделированием и печатью деталей в Fusion 360, программной частью на Python, обучением и настройкой компьютерного зрения, веб-интерфейсом с 3D-двойником (Flask + Three.js) и переносом второй версии архитектуры на Ubuntu, ROS 2 Jazzy и Gazebo Harmonic.
 
 ## Видео
+
+Каждое видео из таблицы ниже также проигрывается прямо на странице как автозапускающаяся анимация — нажмите на анимацию, чтобы открыть полное видео.
 
 | Видео | Что показано |
 | --- | --- |
@@ -26,11 +28,13 @@ BERETS - это реальный физический стенд автомат�
 
 ![Крупный план конвейера, сортировочных заслонок и отсортированных яблок](media/berets-physical-prototype.jpg)
 
-![Реальная работа сортировочного конвейера](media/berets-sorting-demo.gif)
+<a href="https://ebergovin-ui.github.io/berets-robotic-apple-sorter/media/berets-prototype-run.mp4"><img src="media/berets-prototype-run.gif" width="640" alt="Физический стенд V2 в работе: дозатор, конвейер, заслонки и 4-осевой манипулятор на линейной рельсе"></a>
+
+<a href="https://ebergovin-ui.github.io/berets-robotic-apple-sorter/media/berets-physical-sorting.mp4"><img src="media/berets-sorting-demo.gif" width="480" alt="Реальная работа сортировочного конвейера"></a>
+
+▶ **Живой запуск прототипа V2** — анимация запускается сама: дозатор, конвейер, аварийный стоп и заслонки. Нажмите на анимацию, чтобы открыть полное видео. [Смотреть полное видео](https://ebergovin-ui.github.io/berets-robotic-apple-sorter/media/berets-prototype-run.mp4)
 
 Полная запись физического прогона: [berets-physical-sorting.mp4](https://ebergovin-ui.github.io/berets-robotic-apple-sorter/media/berets-physical-sorting.mp4)
-
-Живой запуск прототипа V2 — дозатор, конвейер, аварийный стоп и заслонки: [berets-prototype-run.mp4](https://ebergovin-ui.github.io/berets-robotic-apple-sorter/media/berets-prototype-run.mp4)
 
 ## Компьютерное зрение (YOLO + OpenCV)
 
@@ -38,7 +42,7 @@ BERETS - это реальный физический стенд автомат�
 
 ![Кадр с верхней камеры с детекциями и рабочими зонами](media/berets-overhead-camera-detection.png)
 
-![Работа обученной модели YOLO на записи с физического стенда](media/berets-detection-example.gif)
+<a href="https://ebergovin-ui.github.io/berets-robotic-apple-sorter/media/berets-detection-example.mp4"><img src="media/berets-detection-example.gif" width="640" alt="Работа обученной модели YOLO на записи с физического стенда"></a>
 
 [Видео распознавания](https://ebergovin-ui.github.io/berets-robotic-apple-sorter/media/berets-detection-example.mp4) | [Лог предсказаний (JSON)](media/detection-example.json) *(веса модели и обучающий датасет не выложены в публичный репозиторий)*
 

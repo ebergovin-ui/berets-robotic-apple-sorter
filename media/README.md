@@ -14,5 +14,12 @@
 | `berets-physical-sorting.mp4` | Full physical sorting recording, silent |
 | `berets-physical-prototype.jpg` | Still from the physical recording |
 | `berets-dashboard.png` | Operator interface |
+| `berets-3d-simulation.gif` | Autoplaying preview of the 3D digital twin cycle, 760 px / 10 fps excerpt of the simulation |
+| `berets-3d-simulation.mp4` | Full 3D simulation recording (88 s, 1280x720, silent) |
+| `berets-3d-simulation-poster.jpg` | Static poster frame of the 3D simulation |
+| `berets-prototype-run.gif` | Autoplaying preview of the physical V2 bench, 640 px / 10 fps excerpt |
+| `berets-prototype-run.mp4` | Full physical V2 bench recording (84 s, with sound) |
+
+GIF files are what GitHub plays automatically inside a README; each one is a short looping excerpt of the matching MP4. Clicking a GIF opens the full-length video.
 
 See [demonstration notes](../docs/DEMONSTRATIONS.md) for the recording process and interpretation.

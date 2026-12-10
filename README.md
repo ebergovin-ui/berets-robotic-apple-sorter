@@ -4,15 +4,17 @@
 
 ![Assembled BERETS physical prototype with 4-DoF arm, linear rail, conveyor, and apple trays](media/berets-hardware-overview.jpg)
 
-<a href="https://ebergovin-ui.github.io/berets-robotic-apple-sorter/media/berets-3d-simulation.mp4"><img src="media/berets-3d-simulation-poster.jpg" width="1000" alt="3D simulation of the full sorting cycle: the 4-DoF arm swapping a full container while apples are sorted into red, green and yellow channels"></a>
+<a href="https://ebergovin-ui.github.io/berets-robotic-apple-sorter/media/berets-3d-simulation.mp4"><img src="media/berets-3d-simulation.gif" width="1000" alt="Animated 3D simulation of the full sorting cycle: the 4-DoF arm swapping a full container while apples are sorted into red, green and yellow channels"></a>
 
-▶ **3D simulation of the full cycle** — the arm replacing a full container while the gates sort apples into three colour channels. [Watch the video](https://ebergovin-ui.github.io/berets-robotic-apple-sorter/media/berets-3d-simulation.mp4)
+▶ **3D simulation of the full cycle** — autoplaying preview of the arm replacing a full container while the gates sort apples into three colour channels. Click the animation to open the full video. [Watch the full video](https://ebergovin-ui.github.io/berets-robotic-apple-sorter/media/berets-3d-simulation.mp4)
 
 BERETS is a physical robotic sorting bench we built from scratch on a Raspberry Pi 5. A rotary feeder drops apples onto a conveyor belt, an overhead camera classifies red, green, and yellow apples with a custom-trained YOLO model and OpenCV, and three servo gates route them into trays. When a tray fills up, a 4-DoF robot arm riding on a stepper linear rail swaps the full container for an empty one.
 
 I designed and 3D-printed the mechanics in Fusion 360, wrote the Python control and vision stack, built a Flask + Three.js web dashboard with a live 3D digital twin, and started porting the V2 architecture to Ubuntu + ROS 2 Jazzy + Gazebo Harmonic.
 
 ## Videos
+
+Every video in the table below also plays inline as an autoplaying animated preview further down this page — click an animation to open the full-length video.
 
 | Video | What it shows |
 | --- | --- |
@@ -26,11 +28,13 @@ I designed and 3D-printed the mechanics in Fusion 360, wrote the Python control 
 
 ![Close-up of the conveyor, sorting gates, and sorted red, green, and yellow apples](media/berets-physical-prototype.jpg)
 
-![Physical conveyor sorting apples live](media/berets-sorting-demo.gif)
+<a href="https://ebergovin-ui.github.io/berets-robotic-apple-sorter/media/berets-prototype-run.mp4"><img src="media/berets-prototype-run.gif" width="640" alt="The physical V2 bench running live: rotary feeder, conveyor, sorting gates and the 4-DoF arm on its linear rail"></a>
+
+<a href="https://ebergovin-ui.github.io/berets-robotic-apple-sorter/media/berets-physical-sorting.mp4"><img src="media/berets-sorting-demo.gif" width="480" alt="Physical conveyor sorting apples live"></a>
+
+▶ **The V2 prototype running live** — autoplaying preview of the feeder, conveyor, emergency stop and gates. Click the animation to open the full video. [Watch the full video](https://ebergovin-ui.github.io/berets-robotic-apple-sorter/media/berets-prototype-run.mp4)
 
 Watch the full physical test run: [berets-physical-sorting.mp4](https://ebergovin-ui.github.io/berets-robotic-apple-sorter/media/berets-physical-sorting.mp4)
-
-The V2 prototype running live — feeder, conveyor, emergency stop and gates: [berets-prototype-run.mp4](https://ebergovin-ui.github.io/berets-robotic-apple-sorter/media/berets-prototype-run.mp4)
 
 ## Computer Vision (YOLO + OpenCV)
 
@@ -38,7 +42,7 @@ An overhead Logitech C270 camera watches the belt and tracks each apple through 
 
 ![Overhead camera detections and sorting zones](media/berets-overhead-camera-detection.png)
 
-![YOLO predictions on recorded prototype footage](media/berets-detection-example.gif)
+<a href="https://ebergovin-ui.github.io/berets-robotic-apple-sorter/media/berets-detection-example.mp4"><img src="media/berets-detection-example.gif" width="640" alt="YOLO predictions on recorded prototype footage"></a>
 
 [Detection video](https://ebergovin-ui.github.io/berets-robotic-apple-sorter/media/berets-detection-example.mp4) | [Raw prediction log (JSON)](media/detection-example.json) *(trained weights and private dataset are kept outside this public repo)*
 
