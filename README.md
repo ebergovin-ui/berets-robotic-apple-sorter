@@ -4,9 +4,9 @@
 
 ![Assembled BERETS physical prototype with 4-DoF arm, linear rail, conveyor, and apple trays](media/berets-hardware-overview.jpg)
 
-<a href="https://ebergovin-ui.github.io/berets-robotic-apple-sorter/media/berets-3d-simulation.mp4"><img src="media/berets-3d-simulation.gif" width="1000" alt="Animated 3D simulation of the full sorting cycle: the 4-DoF arm swapping a full container while apples are sorted into red, green and yellow channels"></a>
+<a href="https://ebergovin-ui.github.io/berets-robotic-apple-sorter/media/berets-3d-simulation.mp4"><img src="media/berets-3d-simulation.gif" alt="Animated 3D simulation of the full sorting cycle: apples are fed, classified and routed into red, green and yellow channels while the 4-DoF arm swaps a full container"></a>
 
-▶ **3D simulation of the full cycle** — autoplaying preview of the arm replacing a full container while the gates sort apples into three colour channels. Click the animation to open the full video. [Watch the full video](https://ebergovin-ui.github.io/berets-robotic-apple-sorter/media/berets-3d-simulation.mp4)
+▶ **3D simulation of the full cycle (88 s, plays automatically)** — the whole video from the first frame: apples are fed and sorted into the three colour channels, then the arm replaces a full container. Click the animation to open it in full quality. [Watch the full video](https://ebergovin-ui.github.io/berets-robotic-apple-sorter/media/berets-3d-simulation.mp4)
 
 BERETS is a physical robotic sorting bench we built from scratch on a Raspberry Pi 5. A rotary feeder drops apples onto a conveyor belt, an overhead camera classifies red, green, and yellow apples with a custom-trained YOLO model and OpenCV, and three servo gates route them into trays. When a tray fills up, a 4-DoF robot arm riding on a stepper linear rail swaps the full container for an empty one.
 
@@ -14,7 +14,7 @@ I designed and 3D-printed the mechanics in Fusion 360, wrote the Python control 
 
 ## Videos
 
-Every video in the table below also plays inline as an autoplaying animated preview further down this page — click an animation to open the full-length video.
+Every video in the table below plays inline on this page as an autoplaying animation, complete from its first second — click an animation to open the full-quality video.
 
 | Video | What it shows |
 | --- | --- |
@@ -28,13 +28,13 @@ Every video in the table below also plays inline as an autoplaying animated prev
 
 ![Close-up of the conveyor, sorting gates, and sorted red, green, and yellow apples](media/berets-physical-prototype.jpg)
 
-<a href="https://ebergovin-ui.github.io/berets-robotic-apple-sorter/media/berets-prototype-run.mp4"><img src="media/berets-prototype-run.gif" width="640" alt="The physical V2 bench running live: rotary feeder, conveyor, sorting gates and the 4-DoF arm on its linear rail"></a>
+<a href="https://ebergovin-ui.github.io/berets-robotic-apple-sorter/media/berets-prototype-run.mp4"><img src="media/berets-prototype-run.gif" alt="The physical V2 bench running live: rotary feeder, conveyor, sorting gates and the 4-DoF arm on its linear rail"></a>
 
-<a href="https://ebergovin-ui.github.io/berets-robotic-apple-sorter/media/berets-physical-sorting.mp4"><img src="media/berets-sorting-demo.gif" width="480" alt="Physical conveyor sorting apples live"></a>
+<a href="https://ebergovin-ui.github.io/berets-robotic-apple-sorter/media/berets-physical-sorting.mp4"><img src="media/berets-physical-sorting.gif" alt="Physical conveyor sorting apples live"></a>
 
-▶ **The V2 prototype running live** — autoplaying preview of the feeder, conveyor, emergency stop and gates. Click the animation to open the full video. [Watch the full video](https://ebergovin-ui.github.io/berets-robotic-apple-sorter/media/berets-prototype-run.mp4)
+▶ **The V2 prototype running live (84 s, plays automatically)** — the whole recording from the first second: the digital twin on the laptop, then the feeder, conveyor, emergency stop and sorting gates on the bench. Click the animation to open it in full quality. [Watch the full video](https://ebergovin-ui.github.io/berets-robotic-apple-sorter/media/berets-prototype-run.mp4)
 
-Watch the full physical test run: [berets-physical-sorting.mp4](https://ebergovin-ui.github.io/berets-robotic-apple-sorter/media/berets-physical-sorting.mp4)
+▶ **The physical test run (67 s, plays automatically)** — the conveyor and the gates sorting real apples, from the first second. Click the animation to open it in full quality. [Watch the full video](https://ebergovin-ui.github.io/berets-robotic-apple-sorter/media/berets-physical-sorting.mp4)
 
 ## Computer Vision (YOLO + OpenCV)
 
@@ -52,7 +52,7 @@ We built a local web UI (Flask + Three.js) to monitor the line, trigger emergenc
 
 ![BERETS Flask and Three.js web dashboard with live 3D digital twin](media/berets-dashboard.png)
 
-<a href="https://ebergovin-ui.github.io/berets-robotic-apple-sorter/media/berets-full-cycle.mp4"><img src="media/berets-digital-twin.gif" width="1000" alt="Full sorting and tray replacement cycle CAD animation"></a>
+<a href="https://ebergovin-ui.github.io/berets-robotic-apple-sorter/media/berets-full-cycle.mp4"><img src="media/berets-digital-twin.gif" alt="Full sorting and tray replacement cycle CAD animation"></a>
 
 [Full CAD cycle video](https://ebergovin-ui.github.io/berets-robotic-apple-sorter/media/berets-full-cycle.mp4) | [Open interactive 3D model in browser](https://ebergovin-ui.github.io/berets-robotic-apple-sorter/demo/)
 

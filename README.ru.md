@@ -4,9 +4,9 @@
 
 ![Собранный физический стенд BERETS с 4-осевым манипулятором, линейной рельсой, конвейером и лотками](media/berets-hardware-overview.jpg)
 
-<a href="https://ebergovin-ui.github.io/berets-robotic-apple-sorter/media/berets-3d-simulation.mp4"><img src="media/berets-3d-simulation.gif" width="1000" alt="Анимированная 3D-симуляция полного цикла сортировки: манипулятор меняет заполненный контейнер, пока яблоки распределяются по красному, зелёному и жёлтому каналам"></a>
+<a href="https://ebergovin-ui.github.io/berets-robotic-apple-sorter/media/berets-3d-simulation.mp4"><img src="media/berets-3d-simulation.gif" alt="Анимированная 3D-симуляция полного цикла сортировки: яблоки подаются, распознаются и распределяются по красному, зелёному и жёлтому каналам, пока манипулятор меняет заполненный контейнер"></a>
 
-▶ **3D-симуляция полного цикла** — анимация запускается сама: манипулятор заменяет заполненный контейнер, пока заслонки сортируют яблоки по трём цветовым каналам. Нажмите на анимацию, чтобы открыть полное видео. [Смотреть полное видео](https://ebergovin-ui.github.io/berets-robotic-apple-sorter/media/berets-3d-simulation.mp4)
+▶ **3D-симуляция полного цикла (88 с, запускается сама)** — всё видео с первого кадра: яблоки сортируются по трём цветовым каналам, затем манипулятор заменяет заполненный контейнер. Нажмите на анимацию, чтобы открыть её в полном качестве. [Смотреть полное видео](https://ebergovin-ui.github.io/berets-robotic-apple-sorter/media/berets-3d-simulation.mp4)
 
 BERETS - это реальный физический стенд автоматической сортировки на базе Raspberry Pi 5, собранный нами с нуля. Поворотный дозатор подаёт яблоки на конвейерную ленту, верхняя камера в реальном времени распознаёт красные, зелёные и жёлтые яблоки (обученная модель YOLO + OpenCV), а три заслонки на сервоприводах направляют их в нужные контейнеры. Когда контейнер заполняется, 4-осевой манипулятор на линейной рельсе заменяет его на пустой.
 
@@ -14,7 +14,7 @@ BERETS - это реальный физический стенд автомат�
 
 ## Видео
 
-Каждое видео из таблицы ниже также проигрывается прямо на странице как автозапускающаяся анимация — нажмите на анимацию, чтобы открыть полное видео.
+Каждое видео из таблицы ниже проигрывается прямо на этой странице как автозапускающаяся анимация целиком, с первой секунды — нажмите на анимацию, чтобы открыть видео в полном качестве.
 
 | Видео | Что показано |
 | --- | --- |
@@ -28,13 +28,13 @@ BERETS - это реальный физический стенд автомат�
 
 ![Крупный план конвейера, сортировочных заслонок и отсортированных яблок](media/berets-physical-prototype.jpg)
 
-<a href="https://ebergovin-ui.github.io/berets-robotic-apple-sorter/media/berets-prototype-run.mp4"><img src="media/berets-prototype-run.gif" width="640" alt="Физический стенд V2 в работе: дозатор, конвейер, заслонки и 4-осевой манипулятор на линейной рельсе"></a>
+<a href="https://ebergovin-ui.github.io/berets-robotic-apple-sorter/media/berets-prototype-run.mp4"><img src="media/berets-prototype-run.gif" alt="Физический стенд V2 в работе: дозатор, конвейер, заслонки и 4-осевой манипулятор на линейной рельсе"></a>
 
-<a href="https://ebergovin-ui.github.io/berets-robotic-apple-sorter/media/berets-physical-sorting.mp4"><img src="media/berets-sorting-demo.gif" width="480" alt="Реальная работа сортировочного конвейера"></a>
+<a href="https://ebergovin-ui.github.io/berets-robotic-apple-sorter/media/berets-physical-sorting.mp4"><img src="media/berets-physical-sorting.gif" alt="Реальная работа сортировочного конвейера"></a>
 
-▶ **Живой запуск прототипа V2** — анимация запускается сама: дозатор, конвейер, аварийный стоп и заслонки. Нажмите на анимацию, чтобы открыть полное видео. [Смотреть полное видео](https://ebergovin-ui.github.io/berets-robotic-apple-sorter/media/berets-prototype-run.mp4)
+▶ **Живой запуск прототипа V2 (84 с, запускается сама)** — вся запись с первой секунды: цифровой двойник на ноутбуке, затем дозатор, конвейер, аварийный стоп и заслонки на стенде. Нажмите на анимацию, чтобы открыть её в полном качестве. [Смотреть полное видео](https://ebergovin-ui.github.io/berets-robotic-apple-sorter/media/berets-prototype-run.mp4)
 
-Полная запись физического прогона: [berets-physical-sorting.mp4](https://ebergovin-ui.github.io/berets-robotic-apple-sorter/media/berets-physical-sorting.mp4)
+▶ **Физический прогон (67 с, запускается сама)** — конвейер и заслонки, сортирующие реальные яблоки, с первой секунды. Нажмите на анимацию, чтобы открыть её в полном качестве. [Смотреть полное видео](https://ebergovin-ui.github.io/berets-robotic-apple-sorter/media/berets-physical-sorting.mp4)
 
 ## Компьютерное зрение (YOLO + OpenCV)
 
@@ -52,7 +52,7 @@ BERETS - это реальный физический стенд автомат�
 
 ![Веб-интерфейс BERETS на Flask и Three.js с 3D-двойником](media/berets-dashboard.png)
 
-<a href="https://ebergovin-ui.github.io/berets-robotic-apple-sorter/media/berets-full-cycle.mp4"><img src="media/berets-digital-twin.gif" width="1000" alt="Полный цикл сортировки и замены контейнера в CAD-анимации"></a>
+<a href="https://ebergovin-ui.github.io/berets-robotic-apple-sorter/media/berets-full-cycle.mp4"><img src="media/berets-digital-twin.gif" alt="Полный цикл сортировки и замены контейнера в CAD-анимации"></a>
 
 [Полное видео CAD-анимации](https://ebergovin-ui.github.io/berets-robotic-apple-sorter/media/berets-full-cycle.mp4) | [Открыть интерактивную 3D-модель в браузере](https://ebergovin-ui.github.io/berets-robotic-apple-sorter/demo/)
 
