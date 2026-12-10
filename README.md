@@ -4,6 +4,10 @@
 
 ![Assembled BERETS physical prototype with 4-DoF arm, linear rail, conveyor, and apple trays](media/berets-hardware-overview.jpg)
 
+<a href="https://ebergovin-ui.github.io/berets-robotic-apple-sorter/media/berets-3d-simulation.mp4"><img src="media/berets-3d-simulation-poster.jpg" width="1000" alt="3D simulation of the full sorting cycle: the 4-DoF arm swapping a full container while apples are sorted into red, green and yellow channels"></a>
+
+▶ **3D simulation of the full cycle** — the arm replacing a full container while the gates sort apples into three colour channels. [Watch the video](https://ebergovin-ui.github.io/berets-robotic-apple-sorter/media/berets-3d-simulation.mp4)
+
 BERETS is a physical robotic sorting bench we built from scratch on a Raspberry Pi 5. A rotary feeder drops apples onto a conveyor belt, an overhead camera classifies red, green, and yellow apples with a custom-trained YOLO model and OpenCV, and three servo gates route them into trays. When a tray fills up, a 4-DoF robot arm riding on a stepper linear rail swaps the full container for an empty one.
 
 I designed and 3D-printed the mechanics in Fusion 360, wrote the Python control and vision stack, built a Flask + Three.js web dashboard with a live 3D digital twin, and started porting the V2 architecture to Ubuntu + ROS 2 Jazzy + Gazebo Harmonic.
