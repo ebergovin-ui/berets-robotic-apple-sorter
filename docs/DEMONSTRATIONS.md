@@ -22,7 +22,17 @@ The clip demonstrates inference on recorded footage. It does not establish valid
 
 ## Physical video
 
-The physical sorting video is the original 66.68-second demonstration. Its video stream was retained; audio and container metadata were removed for the public copy. The README's physical GIF is a short excerpt at normal playback speed.
+The physical sorting video is the original 66.68-second demonstration. Its video stream was retained; audio and container metadata were removed for the public copy. The README's physical GIF contains the complete 66.68-second recording at reduced resolution and frame rate, so it plays on the page without a click; the MP4 keeps the original quality.
+
+## 100 Ideas for Belarus submission recordings
+
+Two separate recordings were produced for the "100 Ideas for Belarus" submission and are published here.
+
+`media/berets-3d-simulation.mp4` is a rendered 3D animation of the complete sorting cycle: 87.60 seconds, 1280×720, 30 fps, no audio. The camera orbits the bench while apples are fed and routed into the red, green and yellow channels, and the arm replaces a full container. The README GIF contains the complete recording at 480 px and 8 fps, cropped to the bench so the arm and the three channels stay legible; the crop removes only empty background, not content.
+
+`media/berets-prototype-run.mp4` is real footage of the physical V2 bench: 83.64 seconds, 854×480, 25 fps, with sound. It starts on the laptop screen running the 3D digital twin, then moves to the bench itself — rotary feeder, conveyor, emergency stop and sorting gates. The README GIF contains the complete recording at 420 px and 7 fps. No frames were removed, so the playback order matches the original capture.
+
+Both GIFs are the full videos, not excerpts: they start on the first frame of the capture and loop on the page. Clicking one opens the MP4 at original resolution.
 
 ## Installed-camera screenshot
 
